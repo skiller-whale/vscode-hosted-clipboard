@@ -1,0 +1,38 @@
+{
+  "name": "hosted-clipboard",
+  "displayName": "Skiller Whale Hosted Clipboard",
+  "description": "Makes copy and paste work in the terminal of a browser-based editor.",
+  "publisher": "skiller-whale",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skiller-whale/vscode-hosted-clipboard.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "extensionKind": [
+    "workspace"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "keybindings": [
+      {
+        "command": "-workbench.action.terminal.paste",
+        "mac": "cmd+v"
+      },
+      {
+        "command": "-workbench.action.terminal.paste",
+        "win": "ctrl+shift+v",
+        "linux": "ctrl+shift+v"
+      }
+    ]
+  }
+}

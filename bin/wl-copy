@@ -1,0 +1,3 @@
+#!/bin/sh
+# Stand-in for wl-copy that sends text to the browser's clipboard.
+exec "${HOSTED_CLIPBOARD_NODE:-node}" "$(dirname "$0")/copy.js" "$@"
